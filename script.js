@@ -217,6 +217,105 @@
 
 
 
+//1) Создай переменную со значением "Привет мир" и выведи через console.log
+
+// let str = "Привет мир";
+// console.log(str);
+
+// 2) Создай переменную со значением "JavaScript" и выведи первую букву
+// let a = "JavaScript";
+// console.log(a[0]);
+
+// 3) Создай переменную "Hello" и выведи последнюю букву
+
+// let a = "Hello";
+// console.log(a[4]);
+
+// 4) Создай переменную "Frontend" и выведи длину строки
+// let a = "Frontend";
+// console.log(a.length);
+
+// 5) Проверь есть ли буква "a" в слове "Banana" (includes)
+// let a = "Banana";
+// console.log(a.includes('a'));
+
+// 6) Найди индекс буквы "o" в строке "Hello"
+
+// let a = "Hello";
+// console.log(a.lastIndexOf("o"));
+
+
+// 7) Найди последний индекс буквы "l" в строке "Hello"
+// let a = "Hello";
+// console.log(a.includes("l"));
+
+
+// 8) Вырежи слово "мир" из строки "Привет мир" (slice)
+
+// let a = "Привет мир";
+// console.log(a.slice(6));
+
+// 9) Вырежи "world" из строки "Hello world"
+// let a = "Hello world";
+// console.log(a.slice(5));
+
+// 10) Вырежи первые 5 букв из строки "JavaScript"
+// let a = "JavaScript";
+// console.log(a.slice(-5));
+
+// 11) Вырежи последние 3 буквы из строки "Hello"
+// let a = "Hello";
+// console.log(a.slice(-3));
+
+// 12) Дана строка "Привет я живу в Бишкеке" — вырежи слово "Бишкеке"
+
+// let a = "Привет я живу в Бишкеке";
+// console.log(a.slice(15));
+
+// 13) Дана строка "Я люблю JavaScript" — вырежи "JavaScript"
+// let a = "Я люблю JavaScript";
+// console.log(a.slice(7));
+
+// 14) Дана строка "Frontend разработчик" — вырежи "Frontend"
+// let a = "Frontend разработчик";
+// console.log(a.substring(0 , 8));
+
+// 15) Используй substring чтобы вырезать "рип" из "Скрипт"
+// let a = "Скрипт";
+// console.log(a.substring(2 , 5));
+
+// 16) Замени первую букву "o" на "a" в строке "Hello"
+// let a = "Hello";
+// console.log(a.replace("o","a"));
+
+// 17) Замени все буквы "o" на "a" в строке "Hello world"
+// let a = "Hello world";
+// console.log(a.replaceAll("o","a"));
+
+// 18) Повтори строку "Hi " 3 раза
+// let a = "Hi";
+// console.log(a.repeat(3));
+
+// 19) Проверь есть ли слово "Script" в строке "JavaScript"
+// let a = "JavaScript";
+// console.log(a.includes("Script"));
+
+
+
+// 21) Дана строка "Привет Бишкек" — замени "Бишкек" на "Ош"
+// let a = "Привет Бишкек";
+// console.log(a.replace("Бишкек","Ош"));
+
+// 22) Дана строка "Hello world" — вырежи "Hello"
+// let a = "Hello world";
+// console.log(a.slice(0,5));
+
+// 23) Дана строка "JavaScript" — вырежи "Script"
+// let a = "JavaScript";
+// console.log(a.slice(4));
+
+
+
 
 
 
